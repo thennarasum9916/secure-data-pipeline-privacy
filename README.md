@@ -1,10 +1,9 @@
-# Notebook work
+# Results
 
-Create Jupyter notebooks here to document experiments in this order:
+Save actual experiment outputs and charts here, for example:
 
-1. `01_dataset_exploration.ipynb` — inspect the synthetic CSV, column types, missing values and duplicates.
-2. `02_etl_and_protection.ipynb` — demonstrate extraction, cleaning, pseudonymization and age generalization.
-3. `03_differential_privacy.ipynb` — compare a raw aggregate with a noisy aggregate; state epsilon, sensitivity and clipping assumptions.
-4. `04_privacy_utility_evaluation.ipynb` — calculate MAE/RMSE over repeated runs and plot results.
+- `metrics.csv` — experiment configuration, epsilon, sensitivity, MAE, RMSE and processing time.
+- `privacy_utility.png` — chart generated from measured results.
+- `audit_sample.csv` — sanitized audit-event example.
 
-The supplied PDF describes these as project activities; notebooks should contain your actual run outputs.
+Do not present expected trends or illustrative numbers from the report as measured findings.
