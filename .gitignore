@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Secrets and environment
+.env
+*.pem
+*.key
+
+# Local databases and generated outputs
+*.db
+*.sqlite
+*.sqlite3
+results/*.png
+results/*.csv
+
+# Raw/private data: commit only approved synthetic or public samples
+dataset/private/
+dataset/raw/
